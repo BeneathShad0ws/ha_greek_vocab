@@ -1,29 +1,29 @@
 {
   "words": [
     {
-      "word": "πάγος",
-      "example_el": "Ο πάγος έχει λιώσει.",
-      "example_en": "The ice has melted."
+      "word": "διανυσμάτων",
+      "example_el": "Τα διανύσματα δε χρειάζεται να αντιστοιχούν σε μία φυσική ποσότητα. Οτιδήποτε μπορεί να είναι χώρος διανυσμάτων αρκεί να έχουν ορισθεί η πρόσθεση διανυσμάτων και ο πολλαπλασιασμός με βαθμωτό μέγεθος.",
+      "example_en": "Vectors need not correspond to a physical quantity; anything can be a vector space as long as vector addition and scalar multiplication is defined."
     },
     {
-      "word": "αλλεργία",
-      "example_el": "Έχω αλλεργία στο γάλα.",
-      "example_en": "I'm allergic to milk."
+      "word": "γράφουμε",
+      "example_el": "Μαθαίνουμε να διαβάζουμε και να γράφουμε.",
+      "example_en": "We learn to read and write."
     },
     {
-      "word": "αέριο",
-      "example_el": "Γιατί το φυσικό αέριο είναι φθηνότερο από τη βενζίνη;",
-      "example_en": "Why is natural gas cheaper than gasoline?"
+      "word": "λάιλας",
+      "example_el": "Ο Σάμι τραβούσε τα μαλλιά της Λάιλας",
+      "example_en": "Sami was pulling on Layla's hair."
     },
     {
-      "word": "πεπονιού",
-      "example_el": "Έτρωγαν σπόρια πεπονιού καθώς έπαιζαν χαρτιά.",
-      "example_en": "They eat melon seeds while they play cards."
+      "word": "συναντήσεις",
+      "example_el": "Θα συναντήσεις τον Θωμά.",
+      "example_en": "You'll meet Tom."
     },
     {
-      "word": "γέλια",
-      "example_el": "Πεθαίνω στα γέλια!",
-      "example_en": "I'm dying of laughter!"
+      "word": "ράβει",
+      "example_el": "Η μητέρα ράβει.",
+      "example_en": "The mother sews."
     }
   ]
 }
