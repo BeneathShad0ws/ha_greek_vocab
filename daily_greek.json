@@ -1,29 +1,29 @@
 {
   "words": [
     {
-      "word": "διανυσμάτων",
-      "example_el": "Τα διανύσματα δε χρειάζεται να αντιστοιχούν σε μία φυσική ποσότητα. Οτιδήποτε μπορεί να είναι χώρος διανυσμάτων αρκεί να έχουν ορισθεί η πρόσθεση διανυσμάτων και ο πολλαπλασιασμός με βαθμωτό μέγεθος.",
-      "example_en": "Vectors need not correspond to a physical quantity; anything can be a vector space as long as vector addition and scalar multiplication is defined."
+      "word": "τζαμί",
+      "example_el": "Αυτό είναι ένα σπίτι και εκείνο είναι ένα τζαμί.",
+      "example_en": "This is a house and that is a mosque."
     },
     {
-      "word": "γράφουμε",
-      "example_el": "Μαθαίνουμε να διαβάζουμε και να γράφουμε.",
-      "example_en": "We learn to read and write."
+      "word": "ατος",
+      "example_el": "Αυτό είναι σπατάλη χρόνου και χρήµατος.",
+      "example_en": "It's a waste of time and money."
     },
     {
-      "word": "λάιλας",
-      "example_el": "Ο Σάμι τραβούσε τα μαλλιά της Λάιλας",
-      "example_en": "Sami was pulling on Layla's hair."
+      "word": "ζήστε",
+      "example_el": "Ζήστε χωρίς περιορισμούς!",
+      "example_en": "Live without limitations!"
     },
     {
-      "word": "συναντήσεις",
-      "example_el": "Θα συναντήσεις τον Θωμά.",
-      "example_en": "You'll meet Tom."
+      "word": "δειπνίσω",
+      "example_el": "Δεν θέλω να δειπνίσω.",
+      "example_en": "I don't want dinner."
     },
     {
-      "word": "ράβει",
-      "example_el": "Η μητέρα ράβει.",
-      "example_en": "The mother sews."
+      "word": "κρίση",
+      "example_el": "Η χώρα είναι αντιμέτωπη με μια οικονομική κρίση.",
+      "example_en": "The country is confronted with a financial crisis."
     }
   ]
 }
